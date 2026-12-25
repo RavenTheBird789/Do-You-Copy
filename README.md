@@ -34,6 +34,6 @@ alias copy="python3 do_you_copy.py"
 ```
 
 Notes:
-* You must paste or type the hostname or URL of the website that you're probing (ex: https://example.com or example.com instead of just example) otherwise, you'll get an error
+* You must paste or type the hostname or URL of the website that you're probing for an active HTTP/HTTPS connection (ex: https://example.com or example.com instead of just example) otherwise, you'll get an error
 * KeyboardInterrupt (Ctrl + C) can be used to stop the program from running while probing the given hostname or URL
 * If no input is provided for the start and end ports for Option 3, the default values will be 0 and 1024 respectively
