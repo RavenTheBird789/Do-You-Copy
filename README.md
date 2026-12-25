@@ -27,7 +27,7 @@ To run
 python3 do_you_copy.py
 ```
 
-Optional shortcut
+Optional shortcut (in bash)
 
 ```bash
 alias copy="python3 do_you_copy.py"
